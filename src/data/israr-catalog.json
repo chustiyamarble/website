@@ -1,0 +1,2482 @@
+[
+  {
+    "slug": "a-1",
+    "name": "A-1",
+    "category": "quartz",
+    "type": "Quartz",
+    "categories": [
+      "quartz",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/a-1.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/Quartz-A1.png",
+    "source_product_url": "https://israrmarblegranite.com/products/a-1/"
+  },
+  {
+    "slug": "a-2",
+    "name": "A-2",
+    "category": "quartz",
+    "type": "Quartz",
+    "categories": [
+      "quartz",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/a-2.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/Quartz-A2.png",
+    "source_product_url": "https://israrmarblegranite.com/products/a-2/"
+  },
+  {
+    "slug": "a-4",
+    "name": "A-4",
+    "category": "quartz",
+    "type": "Quartz",
+    "categories": [
+      "quartz",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/a-4.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/Quartz-A4.png",
+    "source_product_url": "https://israrmarblegranite.com/products/a-4/"
+  },
+  {
+    "slug": "alaska-white",
+    "name": "Alaska White",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "granite",
+      "imported-granite"
+    ],
+    "image_path": "/catalog-images/israr/alaska-white.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Alaska-White.png",
+    "source_product_url": "https://israrmarblegranite.com/products/alaska-white/"
+  },
+  {
+    "slug": "alpine",
+    "name": "Alpine",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/alpine.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Alpine.png",
+    "source_product_url": "https://israrmarblegranite.com/products/alpine/"
+  },
+  {
+    "slug": "antique-black",
+    "name": "Antique Black",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/antique-black.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/antique-Black.png",
+    "source_product_url": "https://israrmarblegranite.com/products/antique-black/"
+  },
+  {
+    "slug": "antique-blue",
+    "name": "Antique Blue",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/antique-blue.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Antique-Blue.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/antique-blue/"
+  },
+  {
+    "slug": "antique-cream",
+    "name": "Antique Cream",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/antique-cream.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Antique-Cream-Atifical-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/antique-cream/"
+  },
+  {
+    "slug": "antique-green",
+    "name": "Antique Green",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/antique-green.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Antique-Green.png",
+    "source_product_url": "https://israrmarblegranite.com/products/antique-green/"
+  },
+  {
+    "slug": "antique-grey",
+    "name": "Antique Grey",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/antique-grey.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Antique-Grey.png",
+    "source_product_url": "https://israrmarblegranite.com/products/antique-grey/"
+  },
+  {
+    "slug": "antique-maroon",
+    "name": "Antique Maroon",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/antique-maroon.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Antique-Maroon.png",
+    "source_product_url": "https://israrmarblegranite.com/products/antique-maroon/"
+  },
+  {
+    "slug": "antique-white",
+    "name": "Antique White",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/antique-white.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Antique-White-Atifical-.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/antique-white/"
+  },
+  {
+    "slug": "armani-black",
+    "name": "Armani Black",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/armani-black.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/3.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/armani-black/"
+  },
+  {
+    "slug": "armani-grey",
+    "name": "Armani Grey",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/armani-grey.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Armani-Grey.png",
+    "source_product_url": "https://israrmarblegranite.com/products/armani-grey/"
+  },
+  {
+    "slug": "artificial-cream",
+    "name": "Artificial Cream",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/artificial-cream.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/ARTIFICIAL-CREAM-2-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/artificial-cream/"
+  },
+  {
+    "slug": "astoria",
+    "name": "Astoria",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/astoria.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/ASTORIA-.png",
+    "source_product_url": "https://israrmarblegranite.com/products/astoria/"
+  },
+  {
+    "slug": "badal",
+    "name": "Badal",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/badal.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/badal.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/badal/"
+  },
+  {
+    "slug": "baltic-brown",
+    "name": "Baltic Brown",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/baltic-brown.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/BALTIC-BROWN.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/baltic-brown/"
+  },
+  {
+    "slug": "baltic-red",
+    "name": "Baltic Red",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/baltic-red.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/BALTIC-RED-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/baltic-red/"
+  },
+  {
+    "slug": "black-gold",
+    "name": "Black & Gold",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/black-gold.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Black-_-Gold-min-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/black-gold/"
+  },
+  {
+    "slug": "black-white",
+    "name": "Black & White",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/black-white.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Black-White-min-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/black-white/"
+  },
+  {
+    "slug": "black-beauty",
+    "name": "Black Beauty",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/black-beauty.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Black-Beauty.png",
+    "source_product_url": "https://israrmarblegranite.com/products/black-beauty/"
+  },
+  {
+    "slug": "black-marquina",
+    "name": "Black Marquina",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/black-marquina.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/BLACK-MARQUINA-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/black-marquina/"
+  },
+  {
+    "slug": "blue-valley",
+    "name": "Blue Valley",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/blue-valley.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/BLUE-VALLEY-.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/blue-valley/"
+  },
+  {
+    "slug": "booti-seena-cream",
+    "name": "Booti seena Cream",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/booti-seena-cream.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/boticena-cream.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/booti-seena-cream/"
+  },
+  {
+    "slug": "brazil-gold",
+    "name": "Brazil Gold",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/brazil-gold.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/BRAZIL-GOLD-.png",
+    "source_product_url": "https://israrmarblegranite.com/products/brazil-gold/"
+  },
+  {
+    "slug": "bright-rose",
+    "name": "Bright Rose",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/bright-rose.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/BRIGHT-ROSE-.png",
+    "source_product_url": "https://israrmarblegranite.com/products/bright-rose/"
+  },
+  {
+    "slug": "brown-drill",
+    "name": "Brown Drill",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/brown-drill.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Brown-Drill-AtificialJPG-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/brown-drill/"
+  },
+  {
+    "slug": "brown-wave",
+    "name": "Brown Wave",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/brown-wave.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Brown-Wave.png",
+    "source_product_url": "https://israrmarblegranite.com/products/brown-wave/"
+  },
+  {
+    "slug": "butterfly-green",
+    "name": "Butterfly Green",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "granite",
+      "imported-granite"
+    ],
+    "image_path": "/catalog-images/israr/butterfly-green.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Butterfly-Green.png",
+    "source_product_url": "https://israrmarblegranite.com/products/butterfly-green/"
+  },
+  {
+    "slug": "calakatta-nova",
+    "name": "Calakatta Nova",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/calakatta-nova.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Calakatta-Nova.png",
+    "source_product_url": "https://israrmarblegranite.com/products/calakatta-nova/"
+  },
+  {
+    "slug": "california-gold",
+    "name": "California Gold",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/california-gold.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/CALIFORNIA-GOLD-Artificial-1.png",
+    "source_product_url": "https://israrmarblegranite.com/products/california-gold/"
+  },
+  {
+    "slug": "camel-brown",
+    "name": "Camel Brown",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "granite",
+      "pakistani-granite"
+    ],
+    "image_path": "/catalog-images/israr/camel-brown.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/cb.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/camel-brown/"
+  },
+  {
+    "slug": "canmore-white-a",
+    "name": "Canmore White    A",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/canmore-white-a.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/canmore-white.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/canmore-white-a/"
+  },
+  {
+    "slug": "canmore-white-super",
+    "name": "Canmore White Super",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/canmore-white-super.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/canmore-white-super.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/canmore-white-super/"
+  },
+  {
+    "slug": "caramel-brown",
+    "name": "Caramel Brown",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/caramel-brown.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Caramel-Brown.png",
+    "source_product_url": "https://israrmarblegranite.com/products/caramel-brown/"
+  },
+  {
+    "slug": "carlos-grey",
+    "name": "Carlos Grey",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/carlos-grey.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Carlos-Grey.png",
+    "source_product_url": "https://israrmarblegranite.com/products/carlos-grey/"
+  },
+  {
+    "slug": "cat-eye",
+    "name": "Cat Eye",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "pakistani-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/cat-eye.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Cat-Eye.png",
+    "source_product_url": "https://israrmarblegranite.com/products/cat-eye/"
+  },
+  {
+    "slug": "cecelia-white",
+    "name": "Cecelia White",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/cecelia-white.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/CECELIA-WHITE-.png",
+    "source_product_url": "https://israrmarblegranite.com/products/cecelia-white/"
+  },
+  {
+    "slug": "celadon-green",
+    "name": "Celadon Green",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/celadon-green.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Celadon-Green.png",
+    "source_product_url": "https://israrmarblegranite.com/products/celadon-green/"
+  },
+  {
+    "slug": "cherry-pink",
+    "name": "Cherry Pink",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/cherry-pink.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/CHEERY-PINK-min.png",
+    "source_product_url": "https://israrmarblegranite.com/products/cherry-pink/"
+  },
+  {
+    "slug": "chilli-red",
+    "name": "Chilli Red",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/chilli-red.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/CHILLI-RED-min-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/chilli-red/"
+  },
+  {
+    "slug": "china-pink",
+    "name": "China Pink",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "pakistani-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/china-pink.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/China-pink-Granite-min-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/china-pink/"
+  },
+  {
+    "slug": "classic-brown",
+    "name": "Classic Brown",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/classic-brown.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/CLASSIC-BROWN-min.png",
+    "source_product_url": "https://israrmarblegranite.com/products/classic-brown/"
+  },
+  {
+    "slug": "classic-gold",
+    "name": "Classic Gold",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/classic-gold.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Classic-gold.png",
+    "source_product_url": "https://israrmarblegranite.com/products/classic-gold/"
+  },
+  {
+    "slug": "cobra-grey",
+    "name": "Cobra Grey",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "pakistani-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/cobra-grey.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Cobra-Grey.png",
+    "source_product_url": "https://israrmarblegranite.com/products/cobra-grey/"
+  },
+  {
+    "slug": "coffee-brown",
+    "name": "Coffee Brown",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/coffee-brown.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/COFFEE-BROWN-min-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/coffee-brown/"
+  },
+  {
+    "slug": "coffee-wood",
+    "name": "Coffee Wood",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/coffee-wood.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/coffee-wood/"
+  },
+  {
+    "slug": "commando-fancy",
+    "name": "Commando Fancy",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/commando-fancy.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/cammando-fancy.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/commando-fancy/"
+  },
+  {
+    "slug": "copper-silk",
+    "name": "Copper Silk",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "granite",
+      "imported-granite"
+    ],
+    "image_path": "/catalog-images/israr/copper-silk.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/COPPER-SILK-.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/copper-silk/"
+  },
+  {
+    "slug": "creama-marfil",
+    "name": "Creama Marfil",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/creama-marfil.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Creama-Marfil.png",
+    "source_product_url": "https://israrmarblegranite.com/products/creama-marfil/"
+  },
+  {
+    "slug": "crown-pink",
+    "name": "Crown Pink",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "pakistani-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/crown-pink.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Crown-Pink.png",
+    "source_product_url": "https://israrmarblegranite.com/products/crown-pink/"
+  },
+  {
+    "slug": "crystal-green",
+    "name": "Crystal Green",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/crystal-green.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Crystal-Green.png",
+    "source_product_url": "https://israrmarblegranite.com/products/crystal-green/"
+  },
+  {
+    "slug": "crystal-grey",
+    "name": "Crystal Grey",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/crystal-grey.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/cg.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/crystal-grey/"
+  },
+  {
+    "slug": "crystal-yellow",
+    "name": "Crystal Yellow",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "granite",
+      "imported-granite"
+    ],
+    "image_path": "/catalog-images/israr/crystal-yellow.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Crystal-Yellow.png",
+    "source_product_url": "https://israrmarblegranite.com/products/crystal-yellow/"
+  },
+  {
+    "slug": "dark-emparador",
+    "name": "Dark Emparador",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/dark-emparador.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Dark-Emparador.png",
+    "source_product_url": "https://israrmarblegranite.com/products/dark-emparador/"
+  },
+  {
+    "slug": "desert-brown",
+    "name": "Desert Brown",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/desert-brown.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Desert-Brown-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/desert-brown/"
+  },
+  {
+    "slug": "dragon-white",
+    "name": "Dragon White",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/dragon-white.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Dragon-White.png",
+    "source_product_url": "https://israrmarblegranite.com/products/dragon-white/"
+  },
+  {
+    "slug": "dream-pink",
+    "name": "Dream Pink",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/dream-pink.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Dream-Pink-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/dream-pink/"
+  },
+  {
+    "slug": "earth-green",
+    "name": "Earth Green",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/earth-green.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/EARTH-GREEN-Artificial-2.png",
+    "source_product_url": "https://israrmarblegranite.com/products/earth-green/"
+  },
+  {
+    "slug": "emerald-green",
+    "name": "Emerald Green",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "pakistani-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/emerald-green.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Emerald-Green.png",
+    "source_product_url": "https://israrmarblegranite.com/products/emerald-green/"
+  },
+  {
+    "slug": "emerald-pearl-gt",
+    "name": "Emerald Pearl GT",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/emerald-pearl-gt.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Emerald-Pearl-GT.png",
+    "source_product_url": "https://israrmarblegranite.com/products/emerald-pearl-gt/"
+  },
+  {
+    "slug": "emperador-scuro",
+    "name": "Emperador Scuro",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/emperador-scuro.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Emperador-Scuro.png",
+    "source_product_url": "https://israrmarblegranite.com/products/emperador-scuro/"
+  },
+  {
+    "slug": "english-beige",
+    "name": "English Beige",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/english-beige.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/ENGLISH-BAIJ-.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/english-beige/"
+  },
+  {
+    "slug": "ethnic-black",
+    "name": "Ethnic Black",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/ethnic-black.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Ethnic-Black.png",
+    "source_product_url": "https://israrmarblegranite.com/products/ethnic-black/"
+  },
+  {
+    "slug": "fantastico-white",
+    "name": "Fantastico White",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/fantastico-white.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Fantastico-White.png",
+    "source_product_url": "https://israrmarblegranite.com/products/fantastico-white/"
+  },
+  {
+    "slug": "fine-decor",
+    "name": "Fine Decor",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/fine-decor.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Fine-Decor.png",
+    "source_product_url": "https://israrmarblegranite.com/products/fine-decor/"
+  },
+  {
+    "slug": "fish-belly-white",
+    "name": "Fish Belly White",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/fish-belly-white.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Fish-Belly-White.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/fish-belly-white/"
+  },
+  {
+    "slug": "forest-black",
+    "name": "Forest Black",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "pakistani-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/forest-black.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/forest-black.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/forest-black/"
+  },
+  {
+    "slug": "forest-brown",
+    "name": "Forest Brown",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/forest-brown.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Forest-Brown.png",
+    "source_product_url": "https://israrmarblegranite.com/products/forest-brown/"
+  },
+  {
+    "slug": "gem-red",
+    "name": "Gem Red",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/gem-red.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Jem-Red-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/gem-red/"
+  },
+  {
+    "slug": "gilgit-white",
+    "name": "Gilgit White",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "pakistani-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/gilgit-white.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Gilgit-White.png",
+    "source_product_url": "https://israrmarblegranite.com/products/gilgit-white/"
+  },
+  {
+    "slug": "golden-dragon",
+    "name": "Golden Dragon",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/golden-dragon.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Golden-Dragon.png",
+    "source_product_url": "https://israrmarblegranite.com/products/golden-dragon/"
+  },
+  {
+    "slug": "golden-tiger",
+    "name": "Golden Tiger",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/golden-tiger.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Golden-Tiger.png",
+    "source_product_url": "https://israrmarblegranite.com/products/golden-tiger/"
+  },
+  {
+    "slug": "gulf-brown",
+    "name": "Gulf Brown",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/gulf-brown.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/7-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/gulf-brown/"
+  },
+  {
+    "slug": "gulf-crystal",
+    "name": "Gulf Crystal",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/gulf-crystal.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/5.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/gulf-crystal/"
+  },
+  {
+    "slug": "gulf-gold",
+    "name": "Gulf Gold",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/gulf-gold.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/4.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/gulf-gold/"
+  },
+  {
+    "slug": "gulf-grey",
+    "name": "Gulf Grey",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/gulf-grey.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/6.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/gulf-grey/"
+  },
+  {
+    "slug": "gulf-leaf",
+    "name": "Gulf Leaf",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/gulf-leaf.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/GULF-LEAF-Artificial-2.png",
+    "source_product_url": "https://israrmarblegranite.com/products/gulf-leaf/"
+  },
+  {
+    "slug": "gulf-red",
+    "name": "Gulf Red",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/gulf-red.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/GULF-RED-Artificial-1.png",
+    "source_product_url": "https://israrmarblegranite.com/products/gulf-red/"
+  },
+  {
+    "slug": "honey-jade-onyx",
+    "name": "Honey Jade Onyx",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/honey-jade-onyx.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Honey-Jade-Onyx.png",
+    "source_product_url": "https://israrmarblegranite.com/products/honey-jade-onyx/"
+  },
+  {
+    "slug": "i-s-1001",
+    "name": "I & S – 1001",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1001.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1001.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1001/"
+  },
+  {
+    "slug": "i-s-1002",
+    "name": "I & S – 1002",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1002.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1002.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1002/"
+  },
+  {
+    "slug": "i-s-1005",
+    "name": "I & S – 1005",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1005.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1005.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1005/"
+  },
+  {
+    "slug": "i-s-1019",
+    "name": "I & S – 1019",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1019.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1019.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1019/"
+  },
+  {
+    "slug": "i-s-1043",
+    "name": "I & S – 1043",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1043.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1043.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1043/"
+  },
+  {
+    "slug": "i-s-1052",
+    "name": "I & S – 1052",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1052.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1052.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1052/"
+  },
+  {
+    "slug": "i-s-1056",
+    "name": "I & S – 1056",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1056.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1056.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1056/"
+  },
+  {
+    "slug": "i-s-1057",
+    "name": "I & S – 1057",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1057.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1057.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1057/"
+  },
+  {
+    "slug": "i-s-1058",
+    "name": "I & S – 1058",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1058.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1058.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1058/"
+  },
+  {
+    "slug": "i-s-1072",
+    "name": "I & S – 1072",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1072.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1072.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1072/"
+  },
+  {
+    "slug": "i-s-1075",
+    "name": "I & S – 1075",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1075.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1075.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1075/"
+  },
+  {
+    "slug": "i-s-1076",
+    "name": "I & S – 1076",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1076.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1076.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1076/"
+  },
+  {
+    "slug": "i-s-1079",
+    "name": "I & S – 1079",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1079.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1079.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1079/"
+  },
+  {
+    "slug": "i-s-1081",
+    "name": "I & S – 1081",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1081.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1081.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1081/"
+  },
+  {
+    "slug": "i-s-1087",
+    "name": "I & S – 1087",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1087.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1087.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1087/"
+  },
+  {
+    "slug": "i-s-1101",
+    "name": "I & S – 1101",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1101.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1101.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1101/"
+  },
+  {
+    "slug": "i-s-1109",
+    "name": "I & S – 1109",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1109.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1109.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1109/"
+  },
+  {
+    "slug": "i-s-1113",
+    "name": "I & S – 1113",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1113.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/NEW-1113.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1113/"
+  },
+  {
+    "slug": "i-s-1115",
+    "name": "I & S – 1115",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1115.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1115.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1115/"
+  },
+  {
+    "slug": "i-s-1116",
+    "name": "I & S – 1116",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1116.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1116.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1116/"
+  },
+  {
+    "slug": "i-s-1125",
+    "name": "I & S – 1125",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1125.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1125.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1125/"
+  },
+  {
+    "slug": "i-s-1130",
+    "name": "I & S – 1130",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1130.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1130.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1130/"
+  },
+  {
+    "slug": "i-s-1136",
+    "name": "I & S – 1136",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1136.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1136.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1136/"
+  },
+  {
+    "slug": "i-s-1142",
+    "name": "I & S – 1142",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1142.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1142.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1142/"
+  },
+  {
+    "slug": "i-s-1163",
+    "name": "I & S – 1163",
+    "category": "nano-calacatta-series",
+    "type": "Nano Calacatta Series",
+    "categories": [
+      "nano-calacatta-series",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/i-s-1163.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/1163.png",
+    "source_product_url": "https://israrmarblegranite.com/products/i-s-1163/"
+  },
+  {
+    "slug": "ice-blue",
+    "name": "Ice Blue",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/ice-blue.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Ice-Blue.png",
+    "source_product_url": "https://israrmarblegranite.com/products/ice-blue/"
+  },
+  {
+    "slug": "imperial-white",
+    "name": "Imperial White",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "pakistani-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/imperial-white.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/Imperial-Whiite.png",
+    "source_product_url": "https://israrmarblegranite.com/products/imperial-white/"
+  },
+  {
+    "slug": "jibrano-gold",
+    "name": "Jibrano Gold",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "pakistani-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/jibrano-gold.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/08/Jibrano-Gold.png",
+    "source_product_url": "https://israrmarblegranite.com/products/jibrano-gold/"
+  },
+  {
+    "slug": "jungle-green",
+    "name": "Jungle Green",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/jungle-green.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/JUNGLE-GREEN-min.png",
+    "source_product_url": "https://israrmarblegranite.com/products/jungle-green/"
+  },
+  {
+    "slug": "kasa-pink",
+    "name": "Kasa Pink",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "pakistani-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/kasa-pink.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/kasa-pink.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/kasa-pink/"
+  },
+  {
+    "slug": "korean-blue",
+    "name": "Korean Blue",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/korean-blue.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/korean-Blue-min-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/korean-blue/"
+  },
+  {
+    "slug": "lalic-blue",
+    "name": "Lalic Blue",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/lalic-blue.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/LALIC-BLUE.png",
+    "source_product_url": "https://israrmarblegranite.com/products/lalic-blue/"
+  },
+  {
+    "slug": "light-emparador",
+    "name": "Light Emparador",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/light-emparador.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Light-Emparador.png",
+    "source_product_url": "https://israrmarblegranite.com/products/light-emparador/"
+  },
+  {
+    "slug": "magma-gold",
+    "name": "Magma Gold",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/magma-gold.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Magma-Gold.png",
+    "source_product_url": "https://israrmarblegranite.com/products/magma-gold/"
+  },
+  {
+    "slug": "majestic-grey",
+    "name": "Majestic Grey",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/majestic-grey.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Majestic-Grey.png",
+    "source_product_url": "https://israrmarblegranite.com/products/majestic-grey/"
+  },
+  {
+    "slug": "mehran-red",
+    "name": "Mehran Red",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/mehran-red.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Mehran-Red-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/mehran-red/"
+  },
+  {
+    "slug": "mid-grey",
+    "name": "Mid Grey",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/mid-grey.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Mid-Grey.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/mid-grey/"
+  },
+  {
+    "slug": "milk-white",
+    "name": "Milk White",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/milk-white.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/MILK-WHITE-.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/milk-white/"
+  },
+  {
+    "slug": "mocha-coffee",
+    "name": "Mocha Coffee",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/mocha-coffee.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/MOCHA-COFFEE-Artificial-1-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/mocha-coffee/"
+  },
+  {
+    "slug": "monal-green",
+    "name": "Monal Green",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/monal-green.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Monal-Green-new.png",
+    "source_product_url": "https://israrmarblegranite.com/products/monal-green/"
+  },
+  {
+    "slug": "money-tree",
+    "name": "Money Tree",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/money-tree.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Money-Tree.png",
+    "source_product_url": "https://israrmarblegranite.com/products/money-tree/"
+  },
+  {
+    "slug": "morning-rose",
+    "name": "Morning Rose",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/morning-rose.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/MORNING-ROSE.png",
+    "source_product_url": "https://israrmarblegranite.com/products/morning-rose/"
+  },
+  {
+    "slug": "navy-blue",
+    "name": "Navy Blue",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/navy-blue.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Navy-Blue-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/navy-blue/"
+  },
+  {
+    "slug": "nero-aquarium",
+    "name": "Nero Aquarium",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/nero-aquarium.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/NERO-AQUARIUM-.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/nero-aquarium/"
+  },
+  {
+    "slug": "new-crystal-grey",
+    "name": "New Crystal Grey",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/new-crystal-grey.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/New-Crystal-Grey.png",
+    "source_product_url": "https://israrmarblegranite.com/products/new-crystal-grey/"
+  },
+  {
+    "slug": "ocean-brown",
+    "name": "Ocean Brown",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/ocean-brown.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/OCEAN-BROWN-min-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/ocean-brown/"
+  },
+  {
+    "slug": "old-cherry-brown",
+    "name": "Old Cherry Brown",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/old-cherry-brown.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/OLD-CHERRY-BROWN-min-1-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/old-cherry-brown/"
+  },
+  {
+    "slug": "olive-green",
+    "name": "Olive Green",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/olive-green.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Olive-Green-min-1-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/olive-green/"
+  },
+  {
+    "slug": "panda-black",
+    "name": "Panda Black",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/panda-black.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Panda-Black.png",
+    "source_product_url": "https://israrmarblegranite.com/products/panda-black/"
+  },
+  {
+    "slug": "panda-green",
+    "name": "Panda Green",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/panda-green.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Panda-Green.png",
+    "source_product_url": "https://israrmarblegranite.com/products/panda-green/"
+  },
+  {
+    "slug": "panda-grey",
+    "name": "Panda Grey",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/panda-grey.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Panda-Grey.png",
+    "source_product_url": "https://israrmarblegranite.com/products/panda-grey/"
+  },
+  {
+    "slug": "panda-special",
+    "name": "Panda Special",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/panda-special.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Panda-Special.png",
+    "source_product_url": "https://israrmarblegranite.com/products/panda-special/"
+  },
+  {
+    "slug": "panda-white",
+    "name": "Panda White",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble",
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/panda-white.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Panda-White.png",
+    "source_product_url": "https://israrmarblegranite.com/products/panda-white/"
+  },
+  {
+    "slug": "panorama-gold",
+    "name": "Panorama Gold",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/panorama-gold.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Panorama-Gold.png",
+    "source_product_url": "https://israrmarblegranite.com/products/panorama-gold/"
+  },
+  {
+    "slug": "paradiso",
+    "name": "Paradiso",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/paradiso.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Paradiso.png",
+    "source_product_url": "https://israrmarblegranite.com/products/paradiso/"
+  },
+  {
+    "slug": "pearl-white",
+    "name": "Pearl White",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/pearl-white.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/10.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/pearl-white/"
+  },
+  {
+    "slug": "persian-gold",
+    "name": "Persian Gold",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/persian-gold.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Persian-gold.png",
+    "source_product_url": "https://israrmarblegranite.com/products/persian-gold/"
+  },
+  {
+    "slug": "portoro-gold",
+    "name": "Portoro Gold",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/portoro-gold.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Portoro-Gold.png",
+    "source_product_url": "https://israrmarblegranite.com/products/portoro-gold/"
+  },
+  {
+    "slug": "raw-silk",
+    "name": "Raw Silk",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/raw-silk.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/raw-silk.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/raw-silk/"
+  },
+  {
+    "slug": "river-black",
+    "name": "River Black",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/river-black.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/River-Black.png",
+    "source_product_url": "https://israrmarblegranite.com/products/river-black/"
+  },
+  {
+    "slug": "river-green",
+    "name": "River Green",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "pakistani-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/river-green.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/River-Green.png",
+    "source_product_url": "https://israrmarblegranite.com/products/river-green/"
+  },
+  {
+    "slug": "rosa-parino",
+    "name": "Rosa Parino",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/rosa-parino.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/ROSA-PARINO-min.png",
+    "source_product_url": "https://israrmarblegranite.com/products/rosa-parino/"
+  },
+  {
+    "slug": "rosi-pink",
+    "name": "Rosi Pink",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/rosi-pink.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Rosi-Pink.png",
+    "source_product_url": "https://israrmarblegranite.com/products/rosi-pink/"
+  },
+  {
+    "slug": "rosso-alicante",
+    "name": "Rosso Alicante",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/rosso-alicante.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Rosso-Alicante.png",
+    "source_product_url": "https://israrmarblegranite.com/products/rosso-alicante/"
+  },
+  {
+    "slug": "royal-cream",
+    "name": "Royal Cream",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/royal-cream.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Royal-Cream.png",
+    "source_product_url": "https://israrmarblegranite.com/products/royal-cream/"
+  },
+  {
+    "slug": "royal-fancy",
+    "name": "Royal Fancy",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/royal-fancy.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Royal-Fancy-min-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/royal-fancy/"
+  },
+  {
+    "slug": "royal-gold",
+    "name": "Royal Gold",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/royal-gold.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Royal-Gold.png",
+    "source_product_url": "https://israrmarblegranite.com/products/royal-gold/"
+  },
+  {
+    "slug": "sado-grey",
+    "name": "Sado Grey",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/sado-grey.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/SAdo-Grey-min-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/sado-grey/"
+  },
+  {
+    "slug": "sado-white",
+    "name": "Sado White",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/sado-white.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Sado-White-min-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/sado-white/"
+  },
+  {
+    "slug": "sandal-wood",
+    "name": "Sandal Wood",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/sandal-wood.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Sandal-Wood.png",
+    "source_product_url": "https://israrmarblegranite.com/products/sandal-wood/"
+  },
+  {
+    "slug": "sapphire-blue",
+    "name": "Sapphire Blue",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/sapphire-blue.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Sapphire-Blue.png",
+    "source_product_url": "https://israrmarblegranite.com/products/sapphire-blue/"
+  },
+  {
+    "slug": "silver-dragon",
+    "name": "Silver Dragon",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/silver-dragon.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Silver-Dragon.png",
+    "source_product_url": "https://israrmarblegranite.com/products/silver-dragon/"
+  },
+  {
+    "slug": "silver-pearl",
+    "name": "Silver Pearl",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/silver-pearl.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Silver-Pearl.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/silver-pearl/"
+  },
+  {
+    "slug": "silver-storm",
+    "name": "Silver Storm",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/silver-storm.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Silver-Storm.png",
+    "source_product_url": "https://israrmarblegranite.com/products/silver-storm/"
+  },
+  {
+    "slug": "sivec-white",
+    "name": "Sivec White",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/sivec-white.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Sivec-White.png",
+    "source_product_url": "https://israrmarblegranite.com/products/sivec-white/"
+  },
+  {
+    "slug": "sky-onyx",
+    "name": "Sky Onyx",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/sky-onyx.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Sky-Onyx.png",
+    "source_product_url": "https://israrmarblegranite.com/products/sky-onyx/"
+  },
+  {
+    "slug": "snap-white",
+    "name": "Snap White",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/snap-white.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Snap-White.png",
+    "source_product_url": "https://israrmarblegranite.com/products/snap-white/"
+  },
+  {
+    "slug": "snow-black",
+    "name": "Snow Black",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/snow-black.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Snow-black.png",
+    "source_product_url": "https://israrmarblegranite.com/products/snow-black/"
+  },
+  {
+    "slug": "sofitel-gold",
+    "name": "Sofitel Gold",
+    "category": "imported-marble",
+    "type": "Imported Marble",
+    "categories": [
+      "imported-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/sofitel-gold.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Sofitel-Gold.png",
+    "source_product_url": "https://israrmarblegranite.com/products/sofitel-gold/"
+  },
+  {
+    "slug": "sparkle-black",
+    "name": "Sparkle Black",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/sparkle-black.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Sparkle-Black.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/sparkle-black/"
+  },
+  {
+    "slug": "spider-black",
+    "name": "Spider Black",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/spider-black.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Spider-Black.png",
+    "source_product_url": "https://israrmarblegranite.com/products/spider-black/"
+  },
+  {
+    "slug": "statuary-white",
+    "name": "Statuary White",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/statuary-white.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Statuary-White.png",
+    "source_product_url": "https://israrmarblegranite.com/products/statuary-white/"
+  },
+  {
+    "slug": "strawberry-red",
+    "name": "Strawberry Red",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/strawberry-red.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Strawberry-Marble-min-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/strawberry-red/"
+  },
+  {
+    "slug": "sunrise-yellow",
+    "name": "Sunrise Yellow",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/sunrise-yellow.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/8.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/sunrise-yellow/"
+  },
+  {
+    "slug": "tervera",
+    "name": "Tervera",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/tervera.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/tarvera.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/tervera/"
+  },
+  {
+    "slug": "thar-red",
+    "name": "Thar Red",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "pakistani-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/thar-red.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Thar-Red.png",
+    "source_product_url": "https://israrmarblegranite.com/products/thar-red/"
+  },
+  {
+    "slug": "tiger-skin",
+    "name": "Tiger Skin",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/tiger-skin.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Tiger-Skin.png",
+    "source_product_url": "https://israrmarblegranite.com/products/tiger-skin/"
+  },
+  {
+    "slug": "tropical-grey",
+    "name": "Tropical Grey",
+    "category": "pakistani-granite",
+    "type": "Pakistani Granite",
+    "categories": [
+      "pakistani-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/tropical-grey.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Tropical-Grey-Granite-min-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/tropical-grey/"
+  },
+  {
+    "slug": "ubatuba",
+    "name": "Ubatuba",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/ubatuba.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/UBATUBA-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/ubatuba/"
+  },
+  {
+    "slug": "venus-cream",
+    "name": "Venus Cream",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/venus-cream.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Venus-Cream.png",
+    "source_product_url": "https://israrmarblegranite.com/products/venus-cream/"
+  },
+  {
+    "slug": "venus-grey",
+    "name": "Venus Grey",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/venus-grey.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/11/Venus-Grey.png",
+    "source_product_url": "https://israrmarblegranite.com/products/venus-grey/"
+  },
+  {
+    "slug": "verona-normal",
+    "name": "Verona Normal",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/verona-normal.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/Verona-Normal-min-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/verona-normal/"
+  },
+  {
+    "slug": "volga-blue",
+    "name": "Volga Blue",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/volga-blue.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/VOLGA-BLUE-min.png",
+    "source_product_url": "https://israrmarblegranite.com/products/volga-blue/"
+  },
+  {
+    "slug": "water-jet",
+    "name": "Water Jet",
+    "category": "synthetic-marble",
+    "type": "Synthetic Marble",
+    "categories": [
+      "synthetic-marble",
+      "synthetic-stones"
+    ],
+    "image_path": "/catalog-images/israr/water-jet.png",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/WATER-JET-Atificial-1.png",
+    "source_product_url": "https://israrmarblegranite.com/products/water-jet/"
+  },
+  {
+    "slug": "yellow-coffee",
+    "name": "Yellow Coffee",
+    "category": "imported-granite",
+    "type": "Imported Granite",
+    "categories": [
+      "imported-granite",
+      "granite"
+    ],
+    "image_path": "/catalog-images/israr/yellow-coffee.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/YELLOW-GOLD-scaled-1.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/yellow-coffee/"
+  },
+  {
+    "slug": "ziarat-grey-white",
+    "name": "Ziarat Grey White",
+    "category": "pakistani-marble",
+    "type": "Pakistani Marble",
+    "categories": [
+      "pakistani-marble",
+      "marble"
+    ],
+    "image_path": "/catalog-images/israr/ziarat-grey-white.jpg",
+    "image_attribution": "Israr & Sons Industries Pvt Ltd",
+    "image_source_url": "https://israrmarblegranite.com/wp-content/uploads/2026/07/ziarat-grey.jpg",
+    "source_product_url": "https://israrmarblegranite.com/products/ziarat-grey-white/"
+  }
+]

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chustiyamarble.com/sitemap.xml

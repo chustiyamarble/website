@@ -1,0 +1,226 @@
+[
+    {
+        "slug":  "ibex-indus-red",
+        "name":  "IBEX Indus Red Granite",
+        "category":  "granite",
+        "aliases":  [
+
+                    ],
+        "image_filename":  "ibex-indus-red.jpg",
+        "image_attribution":  "Mineral Exploration \u0026 Development Organization (source publisher)",
+        "image_source_url":  "https://medo.com.pk/wp-content/uploads/2025/01/ngmp-orgnl.pdf#page=2"
+    },
+    {
+        "slug":  "mansehra-absolute-black",
+        "name":  "Mansehra Absolute Black Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Mansehra Black",
+                        "Pakistan Absolute Black Granite"
+                    ],
+        "image_filename":  "mansehra-absolute-black.jpg",
+        "image_attribution":  "Planning Commission, Government of Pakistan (source publisher)",
+        "image_source_url":  "https://pc.gov.pk/uploads/report/Dimension_Stone_Cluster_Abbottabad.pdf#page=33"
+    },
+    {
+        "slug":  "pakistani-imperial-white",
+        "name":  "Pakistani Imperial White Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Emperial White"
+                    ],
+        "image_filename":  "pakistani-imperial-white.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/01.granite-gallery/imperial-white.jpg"
+    },
+    {
+        "slug":  "sado-pink",
+        "name":  "Sado Pink Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Sadow Pink"
+                    ],
+        "image_filename":  "sado-pink.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/01.granite-gallery/sado-pink.jpg"
+    },
+    {
+        "slug":  "tropical-grey-granite",
+        "name":  "Tropical Grey Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Tropical Gray"
+                    ],
+        "image_filename":  "tropical-grey-granite.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/01.granite-gallery/tropical-grey.jpg"
+    },
+    {
+        "slug":  "badal-grey",
+        "name":  "Badal Grey Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Badal Gray",
+                        "Badal"
+                    ],
+        "image_filename":  "badal-grey.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/badal.jpg"
+    },
+    {
+        "slug":  "black-zebra",
+        "name":  "Black Zebra Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "image_filename":  "black-zebra.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/black-zebra.jpg"
+    },
+    {
+        "slug":  "camel-beige",
+        "name":  "Camel Beige Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "image_filename":  "camel-beige.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/camel-beige.jpg"
+    },
+    {
+        "slug":  "chitral-white",
+        "name":  "Chitral White Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "image_filename":  "chitral-white.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/chitral-white-marble.jpg"
+    },
+    {
+        "slug":  "jet-black-marble",
+        "name":  "Jet Black Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Jett Black Marble"
+                    ],
+        "image_filename":  "jet-black-marble.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/jet-black.jpg"
+    },
+    {
+        "slug":  "pak-black-and-gold",
+        "name":  "Pak Black \u0026 Gold Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Black \u0026 Gold",
+                        "Black n Gold",
+                        "Michaelangelo (supplier-specific)"
+                    ],
+        "image_filename":  "pak-black-and-gold.jpg",
+        "image_attribution":  "K2 Stones, Marbles \u0026 Granites (source publisher)",
+        "image_source_url":  "https://k2stones.com/wp-content/plugins/k2-photography/photos/k2-01.jpg?v=1.1.0"
+    },
+    {
+        "slug":  "pakistan-chocolate-brown",
+        "name":  "Pakistan Chocolate Brown Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Pakistan Chocolate Marble"
+                    ],
+        "image_filename":  "pakistan-chocolate-brown.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/chocolate-brown.jpg"
+    },
+    {
+        "slug":  "pakistani-botticino-cream",
+        "name":  "Pakistani Botticino Cream Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Botticino Cream"
+                    ],
+        "image_filename":  "pakistani-botticino-cream.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/botticino-cream.jpg"
+    },
+    {
+        "slug":  "red-white",
+        "name":  "Red \u0026 White Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Red White"
+                    ],
+        "image_filename":  "red-white.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/red-white.jpg"
+    },
+    {
+        "slug":  "royal-cream",
+        "name":  "Royal Cream Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "image_filename":  "royal-cream.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/royal-cream.jpg"
+    },
+    {
+        "slug":  "strawberry",
+        "name":  "Strawberry Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Strawberry Red"
+                    ],
+        "image_filename":  "strawberry.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/strawberry-marble.jpg"
+    },
+    {
+        "slug":  "sunny-grey",
+        "name":  "Sunny Grey Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Sunny Gray"
+                    ],
+        "image_filename":  "sunny-grey.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/sunny-grey.jpg"
+    },
+    {
+        "slug":  "sunny-white",
+        "name":  "Sunny White Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "image_filename":  "sunny-white.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/sunny-white.jpg"
+    },
+    {
+        "slug":  "tavera-light",
+        "name":  "Tavera Light Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Travera Light"
+                    ],
+        "image_filename":  "tavera-light.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/travera-light-marble.jpg"
+    },
+    {
+        "slug":  "ziarat-white",
+        "name":  "Ziarat White Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Ziarrat White"
+                    ],
+        "image_filename":  "ziarat-white.jpg",
+        "image_attribution":  "All Pakistan Marble Industries Association (source publisher)",
+        "image_source_url":  "https://www.apmia.org.pk/user/pages/05.gallery/04.marble-gallery/ziarat-white.jpg"
+    }
+]

@@ -1,0 +1,357 @@
+[
+    {
+        "slug":  "angola-black",
+        "name":  "Angola Black Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Negro Angola",
+                        "Nero Angola"
+                    ],
+        "origin_country":  "Angola",
+        "image_filename":  "angola-black.jpg",
+        "image_attribution":  "Hardscape Products Limited",
+        "image_source_url":  "https://hardscapeproducts.co.uk/wp-content/uploads/2023/09/Angola-Black-Granite-Test-Data.pdf#page=1",
+        "image_path":  "angola/angola-black.jpg"
+    },
+    {
+        "slug":  "giallo-ornamental",
+        "name":  "Giallo Ornamental Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Amarelo Ornamental"
+                    ],
+        "origin_country":  "Brazil",
+        "image_filename":  "giallo-ornamental.jpg",
+        "image_attribution":  "Cosentino (SenSa Color Guide, hosted by EKB Kitchens)",
+        "image_source_url":  "https://ekbkitchens.com/wp-content/uploads/2017/09/sensa.pdf#page=1",
+        "image_path":  "brazil/giallo-ornamental.jpg"
+    },
+    {
+        "slug":  "giallo-veneziano",
+        "name":  "Giallo Veneziano Granite",
+        "category":  "granite",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "Brazil",
+        "image_filename":  "giallo-veneziano.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=21",
+        "image_path":  "brazil/giallo-veneziano.jpg"
+    },
+    {
+        "slug":  "santa-cecilia",
+        "name":  "Santa Cecilia Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Santa Cecília"
+                    ],
+        "origin_country":  "Brazil",
+        "image_filename":  "santa-cecilia.jpg",
+        "image_attribution":  "Cosentino (SenSa Color Guide, hosted by EKB Kitchens)",
+        "image_source_url":  "https://ekbkitchens.com/wp-content/uploads/2017/09/sensa.pdf#page=1",
+        "image_path":  "brazil/santa-cecilia.jpg"
+    },
+    {
+        "slug":  "ubatuba",
+        "name":  "Ubatuba Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Uba Tuba",
+                        "Verde Ubatuba"
+                    ],
+        "origin_country":  "Brazil",
+        "image_filename":  "ubatuba.jpg",
+        "image_attribution":  "Cosentino (SenSa Color Guide, hosted by EKB Kitchens)",
+        "image_source_url":  "https://ekbkitchens.com/wp-content/uploads/2017/09/sensa.pdf#page=1",
+        "image_path":  "brazil/ubatuba.jpg"
+    },
+    {
+        "slug":  "verde-butterfly",
+        "name":  "Verde Butterfly Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Butterfly Green"
+                    ],
+        "origin_country":  "Brazil",
+        "image_filename":  "verde-butterfly.jpg",
+        "image_attribution":  "Cosentino (SenSa Color Guide, hosted by EKB Kitchens)",
+        "image_source_url":  "https://ekbkitchens.com/wp-content/uploads/2017/09/sensa.pdf#page=1",
+        "image_path":  "brazil/verde-butterfly.jpg"
+    },
+    {
+        "slug":  "almond-mauve",
+        "name":  "Almond Mauve Granite",
+        "category":  "granite",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "China",
+        "image_filename":  "almond-mauve.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=20",
+        "image_path":  "china/almond-mauve.jpg"
+    },
+    {
+        "slug":  "bainbrook-brown",
+        "name":  "Bainbrook Brown Granite",
+        "category":  "granite",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "China",
+        "image_filename":  "bainbrook-brown.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=20",
+        "image_path":  "china/bainbrook-brown.jpg"
+    },
+    {
+        "slug":  "sunset-gold-china",
+        "name":  "Chinese Sunset Gold Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Sunset Gold (China)"
+                    ],
+        "origin_country":  "China",
+        "image_filename":  "sunset-gold-china.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=24",
+        "image_path":  "china/sunset-gold-china.jpg"
+    },
+    {
+        "slug":  "finnish-baltic-brown",
+        "name":  "Baltic Brown Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Ylämaan ruskea"
+                    ],
+        "origin_country":  "Finland",
+        "image_filename":  "finnish-baltic-brown.jpg",
+        "image_attribution":  "Palin Granit Oy",
+        "image_source_url":  "https://images.squarespace-cdn.com/content/v1/5e78a088e4570b2fa9c50f42/1587384472019-W28PBY5ULEAGZB3AY10A/Baltic_Brown_D_Palin_12.jpg",
+        "image_path":  "finland/finnish-baltic-brown.jpg"
+    },
+    {
+        "slug":  "finnish-baltic-green",
+        "name":  "Baltic Green Granite",
+        "category":  "granite",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "Finland",
+        "image_filename":  "finnish-baltic-green.jpg",
+        "image_attribution":  "Palin Granit Oy",
+        "image_source_url":  "https://images.squarespace-cdn.com/content/v1/5e78a088e4570b2fa9c50f42/6e63e8a2-aa9d-4be5-bb37-11c801ca8691/Palin+Granit_01.jpg?format=1000w",
+        "image_path":  "finland/finnish-baltic-green.jpg"
+    },
+    {
+        "slug":  "desert-brown",
+        "name":  "Desert Brown Granite",
+        "category":  "granite",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "India",
+        "image_filename":  "desert-brown.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=21",
+        "image_path":  "india/desert-brown.jpg"
+    },
+    {
+        "slug":  "indian-absolute-black",
+        "name":  "Indian Absolute Black Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Absolute Black (India)"
+                    ],
+        "origin_country":  "India",
+        "image_filename":  "indian-absolute-black.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=19",
+        "image_path":  "india/indian-absolute-black.jpg"
+    },
+    {
+        "slug":  "black-galaxy-india",
+        "name":  "Indian Black Galaxy Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Black Galaxy (India)"
+                    ],
+        "origin_country":  "India",
+        "image_filename":  "black-galaxy-india.jpg",
+        "image_attribution":  "Cosentino (SenSa Color Guide, hosted by EKB Kitchens)",
+        "image_source_url":  "https://ekbkitchens.com/wp-content/uploads/2017/09/sensa.pdf#page=1",
+        "image_path":  "india/black-galaxy-india.jpg"
+    },
+    {
+        "slug":  "ivory-white-india",
+        "name":  "Indian Ivory White Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Ivory White (India)"
+                    ],
+        "origin_country":  "India",
+        "image_filename":  "ivory-white-india.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=22",
+        "image_path":  "india/ivory-white-india.jpg"
+    },
+    {
+        "slug":  "juparana-colombo",
+        "name":  "Juparana Colombo Granite",
+        "category":  "granite",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "India",
+        "image_filename":  "juparana-colombo.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=22",
+        "image_path":  "india/juparana-colombo.jpg"
+    },
+    {
+        "slug":  "kashmir-gold",
+        "name":  "Kashmir Gold Granite",
+        "category":  "granite",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "India",
+        "image_filename":  "kashmir-gold.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=22",
+        "image_path":  "india/kashmir-gold.jpg"
+    },
+    {
+        "slug":  "madura-gold",
+        "name":  "Madura Gold Granite",
+        "category":  "granite",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "India",
+        "image_filename":  "madura-gold.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=23",
+        "image_path":  "india/madura-gold.jpg"
+    },
+    {
+        "slug":  "new-imperial-red",
+        "name":  "New Imperial Red Granite",
+        "category":  "granite",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "India",
+        "image_filename":  "new-imperial-red.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=23",
+        "image_path":  "india/new-imperial-red.jpg"
+    },
+    {
+        "slug":  "shivakashi",
+        "name":  "Shivakashi Granite",
+        "category":  "granite",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "India",
+        "image_filename":  "shivakashi.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=23",
+        "image_path":  "india/shivakashi.jpg"
+    },
+    {
+        "slug":  "steel-grey-india",
+        "name":  "Steel Grey Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Steel Gray"
+                    ],
+        "origin_country":  "India",
+        "image_filename":  "steel-grey-india.jpg",
+        "image_attribution":  "Granite Mill",
+        "image_source_url":  "https://206granite.com/wp-content/uploads/2018/05/Steel-Gray-Slab-400x284.png",
+        "image_path":  "india/steel-grey-india.jpg"
+    },
+    {
+        "slug":  "tan-brown",
+        "name":  "Tan Brown Granite",
+        "category":  "granite",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "India",
+        "image_filename":  "tan-brown.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=24",
+        "image_path":  "india/tan-brown.jpg"
+    },
+    {
+        "slug":  "rosa-beta",
+        "name":  "Rosa Beta Granite",
+        "category":  "granite",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "Italy",
+        "image_filename":  "rosa-beta.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=23",
+        "image_path":  "italy/rosa-beta.jpg"
+    },
+    {
+        "slug":  "norwegian-blue-pearl",
+        "name":  "Blue Pearl Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Lundhs Blue"
+                    ],
+        "origin_country":  "Norway",
+        "image_filename":  "norwegian-blue-pearl.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=21",
+        "image_path":  "norway/norwegian-blue-pearl.jpg"
+    },
+    {
+        "slug":  "norwegian-emerald-pearl",
+        "name":  "Emerald Pearl Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Lundhs Emerald"
+                    ],
+        "origin_country":  "Norway",
+        "image_filename":  "norwegian-emerald-pearl.jpg",
+        "image_attribution":  "Natural Stone Resources",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=21",
+        "image_path":  "norway/norwegian-emerald-pearl.jpg"
+    },
+    {
+        "slug":  "tropical-brown-saudi",
+        "name":  "Tropical Brown Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Tropical Brown (Saudi Arabia)"
+                    ],
+        "origin_country":  "Saudi Arabia",
+        "image_filename":  "tropical-brown-saudi.jpg",
+        "image_attribution":  "Cosentino (SenSa Color Guide, hosted by EKB Kitchens)",
+        "image_source_url":  "https://ekbkitchens.com/wp-content/uploads/2017/09/sensa.pdf#page=1",
+        "image_path":  "saudi-arabia/tropical-brown-saudi.jpg"
+    },
+    {
+        "slug":  "zimbabwe-black",
+        "name":  "Zimbabwe Black Granite",
+        "category":  "granite",
+        "aliases":  [
+                        "Negro Zimbabwe",
+                        "Nero Zimbabwe",
+                        "Zimbabwe Absolute Black"
+                    ],
+        "origin_country":  "Zimbabwe",
+        "image_filename":  "zimbabwe-black.jpg",
+        "image_attribution":  "Levantina",
+        "image_source_url":  "https://www.levantina.com/files/c9e5471c4e29dbdfb9027d63ccfd9ac4/10002402/1/negro-zimbabwe.pdf?d=1#page=1",
+        "image_path":  "zimbabwe/zimbabwe-black.jpg"
+    }
+]

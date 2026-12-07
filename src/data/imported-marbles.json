@@ -1,0 +1,466 @@
+[
+    {
+        "slug":  "cherry-blossom-china",
+        "name":  "Cherry Blossom Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "China",
+        "image_filename":  "cherry-blossom-china.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=6",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=6",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "china/cherry-blossom-china.jpg"
+    },
+    {
+        "slug":  "ming-green-china",
+        "name":  "Ming Green Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "China",
+        "image_filename":  "ming-green-china.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=12",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=12",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "china/ming-green-china.jpg"
+    },
+    {
+        "slug":  "oriental-white-china",
+        "name":  "Oriental White Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "China",
+        "image_filename":  "oriental-white-china.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=12",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=12",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "china/oriental-white-china.jpg"
+    },
+    {
+        "slug":  "french-vanilla-greece",
+        "name":  "French Vanilla Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "Greece",
+        "image_filename":  "french-vanilla-greece.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=9",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=9",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "greece/french-vanilla-greece.jpg"
+    },
+    {
+        "slug":  "thassos-white",
+        "name":  "Thassos White Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "White Thassos"
+                    ],
+        "origin_country":  "Greece",
+        "image_filename":  "thassos-white.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=16",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=16",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "greece/thassos-white.jpg"
+    },
+    {
+        "slug":  "bardiglio-imperiale",
+        "name":  "Bardiglio Imperiale Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "Italy",
+        "image_filename":  "bardiglio-imperiale.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=3",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=3",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "italy/bardiglio-imperiale.jpg"
+    },
+    {
+        "slug":  "bardiglio-nuvolato",
+        "name":  "Bardiglio Nuvolato Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "Italy",
+        "image_filename":  "bardiglio-nuvolato.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=3",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=3",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "italy/bardiglio-nuvolato.jpg"
+    },
+    {
+        "slug":  "bianco-carrara-cd",
+        "name":  "Bianco Carrara CD Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Carrara CD"
+                    ],
+        "origin_country":  "Italy",
+        "image_filename":  "bianco-carrara-cd.jpg",
+        "image_attribution":  "Lysippos via Wikimedia Commons",
+        "photographer":  "Lysippos",
+        "source_url":  "https://commons.wikimedia.org/wiki/File:Carrara_marble_CD.jpg",
+        "image_source_url":  "https://upload.wikimedia.org/wikipedia/commons/d/d2/Carrara_marble_CD.jpg",
+        "image_license_status":  "CC BY-SA 4.0",
+        "image_license_url":  "https://creativecommons.org/licenses/by-sa/4.0/",
+        "image_path":  "italy/bianco-carrara-cd.jpg"
+    },
+    {
+        "slug":  "bianco-carrara",
+        "name":  "Bianco Carrara Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "White Carrara"
+                    ],
+        "origin_country":  "Italy",
+        "image_filename":  "bianco-carrara.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=17",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=17",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "italy/bianco-carrara.jpg"
+    },
+    {
+        "slug":  "breccia-oniciata",
+        "name":  "Breccia Oniciata Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "Italy",
+        "image_filename":  "breccia-oniciata.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=5",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=5",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "italy/breccia-oniciata.jpg"
+    },
+    {
+        "slug":  "calacatta-caldia",
+        "name":  "Calacatta Caldia Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "Italy",
+        "image_filename":  "calacatta-caldia.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=5",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=5",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "italy/calacatta-caldia.jpg"
+    },
+    {
+        "slug":  "calacatta-gold-bettogli-extra",
+        "name":  "Calacatta Gold Bettogli Extra Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "Italy",
+        "image_filename":  "calacatta-gold-bettogli-extra.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=6",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=6",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "italy/calacatta-gold-bettogli-extra.jpg"
+    },
+    {
+        "slug":  "calacatta-gold",
+        "name":  "Calacatta Gold Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "Italy",
+        "image_filename":  "calacatta-gold.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=5",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=5",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "italy/calacatta-gold.jpg"
+    },
+    {
+        "slug":  "italian-botticino-fiorito",
+        "name":  "Italian Botticino Fiorito Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Botticino Fiorito"
+                    ],
+        "origin_country":  "Italy",
+        "image_filename":  "italian-botticino-fiorito.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=5",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=5",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "italy/italian-botticino-fiorito.jpg"
+    },
+    {
+        "slug":  "italian-daino-reale",
+        "name":  "Italian Daino Reale Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Daino Reale (Italy)"
+                    ],
+        "origin_country":  "Italy",
+        "image_filename":  "italian-daino-reale.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=8",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=8",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "italy/italian-daino-reale.jpg"
+    },
+    {
+        "slug":  "rosso-levanto-italy",
+        "name":  "Italian Rosso Levanto Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Rosso Levanto (Italy)"
+                    ],
+        "origin_country":  "Italy",
+        "image_filename":  "rosso-levanto-italy.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=14",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=14",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "italy/rosso-levanto-italy.jpg"
+    },
+    {
+        "slug":  "rosa-verona",
+        "name":  "Rosa Verona Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "Italy",
+        "image_filename":  "rosa-verona.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=14",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=14",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "italy/rosa-verona.jpg"
+    },
+    {
+        "slug":  "crema-marfil",
+        "name":  "Crema Marfil Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "Spain",
+        "image_filename":  "crema-marfil.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=7",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=7",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "spain/crema-marfil.jpg"
+    },
+    {
+        "slug":  "rojo-alicante",
+        "name":  "Rojo Alicante Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Alicante Red"
+                    ],
+        "origin_country":  "Spain",
+        "image_filename":  "rojo-alicante.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=14",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=14",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "spain/rojo-alicante.jpg"
+    },
+    {
+        "slug":  "spanish-dark-emperador",
+        "name":  "Spanish Dark Emperador Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Emperador Dark",
+                        "Marrón Emperador"
+                    ],
+        "origin_country":  "Spain",
+        "image_filename":  "spanish-dark-emperador.jpg",
+        "image_attribution":  "Marmi di Carrara",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://www.marmidicarrara.com/en/materials/emperador-dark",
+        "image_source_url":  "https://www.marmidicarrara.com/api/media/file/emperador-dark-3-1200x676.webp",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "spain/spanish-dark-emperador.jpg"
+    },
+    {
+        "slug":  "spanish-emperador-light",
+        "name":  "Spanish Emperador Light Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Emperador Claro",
+                        "Light Emperador (Spain)"
+                    ],
+        "origin_country":  "Spain",
+        "image_filename":  "spanish-emperador-light.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=9",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=9",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "spain/spanish-emperador-light.jpg"
+    },
+    {
+        "slug":  "spanish-negro-marquina",
+        "name":  "Spanish Negro Marquina Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Nero Marquina",
+                        "Negro Markina",
+                        "Black Marquina"
+                    ],
+        "origin_country":  "Spain",
+        "image_filename":  "spanish-negro-marquina.jpg",
+        "image_attribution":  "Levantina",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://www.levantina.com/files/eeb8ebe513fffec23827f8a5cd85a87f/10002467/1/catalogo-tabla-marmol---ing.pdf?d=1#page=37",
+        "image_source_url":  "https://www.levantina.com/files/eeb8ebe513fffec23827f8a5cd85a87f/10002467/1/catalogo-tabla-marmol---ing.pdf?d=1#page=37",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "spain/spanish-negro-marquina.jpg"
+    },
+    {
+        "slug":  "afyon-sugar",
+        "name":  "Afyon Sugar Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Afyon Sugar (Crunch)"
+                    ],
+        "origin_country":  "Turkey",
+        "image_filename":  "afyon-sugar.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=3",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=3",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "turkey/afyon-sugar.jpg"
+    },
+    {
+        "slug":  "turkish-bianco-dolomite",
+        "name":  "Bianco Dolomite Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Bianco Dolomite (Turkey)"
+                    ],
+        "origin_country":  "Turkey",
+        "image_filename":  "turkish-bianco-dolomite.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=4",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=4",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "turkey/turkish-bianco-dolomite.jpg"
+    },
+    {
+        "slug":  "crema-cappuccino-turkey",
+        "name":  "Crema Cappuccino Marble",
+        "category":  "marble",
+        "aliases":  [
+
+                    ],
+        "origin_country":  "Turkey",
+        "image_filename":  "crema-cappuccino-turkey.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=6",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=6",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "turkey/crema-cappuccino-turkey.jpg"
+    },
+    {
+        "slug":  "tundra-grey",
+        "name":  "Tundra Grey Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Silver Marble (supplier name)",
+                        "Tundra Gray"
+                    ],
+        "origin_country":  "Turkey",
+        "image_filename":  "tundra-grey.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=15",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=15",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "turkey/tundra-grey.jpg"
+    },
+    {
+        "slug":  "turkish-emperador-light",
+        "name":  "Turkish Emperador Light Marble",
+        "category":  "marble",
+        "aliases":  [
+                        "Light Emperador (Turkey)"
+                    ],
+        "origin_country":  "Turkey",
+        "image_filename":  "turkish-emperador-light.jpg",
+        "image_attribution":  "Natural Stone Resources (catalog publisher)",
+        "photographer":  "Not credited in catalog",
+        "source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=9",
+        "image_source_url":  "https://nsrstone.com/wp-content/uploads/2021/10/Natural-Stone-Resources-2019-Main-Catalog_los_res.pdf#page=9",
+        "image_license_status":  "No commercial reuse license verified",
+        "image_license_url":  null,
+        "image_path":  "turkey/turkish-emperador-light.jpg"
+    }
+]

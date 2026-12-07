@@ -1,0 +1,11 @@
+{
+  "title": "Chustiya Marble | Marble, Granite & Natural Stone",
+  "description": "Explore Chustiya Marble's collection of marble, granite, and natural stone for architectural projects.",
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
