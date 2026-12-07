@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { createPortal } from "react-dom";
 import israrCatalog from "./data/israr-catalog.json";
 import israrProductOrigins from "./data/israr-product-origins.json";
 
@@ -162,6 +163,19 @@ function Header({ page, setPage, quoteCount }: { page: Page; setPage: (p: Page) 
   const go = (p: Page) => { setPage(p); setOpen(false); window.scrollTo(0, 0); };
   return (
     <header className="header">
+      {open && createPortal(
+        <div className="mobile-drawer">
+          <div className="drawer-top"><Wordmark /><button className="icon-button" aria-label="Close menu" onClick={() => setOpen(false)}><Icon name="close" /></button></div>
+          <button onClick={() => go("home")}>Home <span>01</span></button>
+          <button onClick={() => go("category:granite")}>Collections <span>02</span></button>
+          <button onClick={() => go("wishlist")}>Wish list <span>♥</span></button>
+          <button onClick={() => go("projects")}>Projects <span>03</span></button>
+          <button onClick={() => go("our-story")}>Our Story <span>04</span></button>
+          <button onClick={() => go("contact")}>Contact <span>05</span></button>
+          <button onClick={() => go("quote")}>Quote Bag <span>{quoteCount}</span></button>
+        </div>,
+        document.body,
+      )}
       <Wordmark />
       <nav className="desktop-nav">
         <button className={page === "home" ? "active" : ""} onClick={() => go("home")}>Home</button>
@@ -194,16 +208,6 @@ function Header({ page, setPage, quoteCount }: { page: Page; setPage: (p: Page) 
         <button className="text-button desktop-only" onClick={() => go("quote")}>Request a quote <Icon name="arrow" size={17} /></button>
         <button className="icon-button mobile-only" aria-label="Open menu" onClick={() => setOpen(true)}><Icon name="menu" /></button>
       </div>
-      {open && <div className="mobile-drawer">
-        <div className="drawer-top"><Wordmark /><button className="icon-button" onClick={() => setOpen(false)}><Icon name="close" /></button></div>
-        <button onClick={() => go("home")}>Home <span>01</span></button>
-        <button onClick={() => go("category:granite")}>Collections <span>02</span></button>
-        <button onClick={() => go("wishlist")}>Wish list <span>♥</span></button>
-        <button onClick={() => go("projects")}>Projects <span>03</span></button>
-        <button onClick={() => go("our-story")}>Our Story <span>04</span></button>
-        <button onClick={() => go("contact")}>Contact <span>05</span></button>
-        <button onClick={() => go("quote")}>Quote Bag <span>{quoteCount}</span></button>
-      </div>}
     </header>
   );
 }
